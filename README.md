@@ -1,6 +1,6 @@
 # Xe dò line ESP32-S3
 
-Xe dò line sử dụng ESP32-S3, mạch PCB riêng, dãy 9 mắt hồng ngoại và bộ điều khiển PID. Cảm biến VL53L0X hỗ trợ phát hiện vật cản phía trước; MPU6050 cung cấp dữ liệu chuyển động để hỗ trợ điều khiển hướng và tìm lại line.
+Xe dò line sử dụng ESP32-S3, mạch PCB riêng, cụm cảm biến quang 18 phần tử và bộ điều khiển PID. VL53L0X hỗ trợ phát hiện vật cản phía trước; MPU6050 cung cấp dữ liệu chuyển động để hỗ trợ điều khiển hướng và tìm lại line.
 
 <img src="media/images/robot-front.jpg" alt="Xe dò line ESP32-S3 — góc nhìn phía trước" width="440">
 
@@ -8,13 +8,11 @@ Xe dò line sử dụng ESP32-S3, mạch PCB riêng, dãy 9 mắt hồng ngoại
 
 Phần điều khiển được thiết kế cho các chức năng:
 
-- Đọc 9 mắt hồng ngoại để xác định vị trí vạch và điều chỉnh hai động cơ bằng PID.
-- Xử lý cua, giao lộ và lựa chọn nhánh trái/phải.
+- Thu nhận tín hiệu từ 9 kênh cảm biến quang để xác định vị trí vạch và điều chỉnh tốc độ hai động cơ bằng PID.
+- Điều khiển hướng di chuyển tại các đoạn cong và điểm giao cắt theo quy tắc chọn nhánh đã cấu hình.
 - Phát hiện vật cản bằng VL53L0X, thực hiện thao tác né và tìm lại line.
 - Sử dụng gyro của MPU6050 để hỗ trợ giữ hướng và kiểm soát góc quay tương đối.
 - Hiệu chuẩn cảm biến, chỉnh thông số và theo dõi trạng thái qua giao diện Wi-Fi trên xe.
-
-Các chức năng trên mô tả thiết kế hiện tại. Video ở phần bên dưới ghi lại một lượt chạy thực tế trên đường line băng keo đen; chưa kèm số đo vận tốc hoặc thông số PID của lượt quay.
 
 ## Linh kiện sử dụng
 
@@ -22,29 +20,29 @@ Các chức năng trên mô tả thiết kế hiện tại. Video ở phần bê
 |---|---:|---|
 | Board phát triển ESP32-S3 | 1 | Đọc cảm biến, xử lý điều khiển và cung cấp giao diện Wi-Fi |
 | PCB riêng cho xe | 1 | Kết nối board điều khiển, khối nguồn, driver và dãy cảm biến |
-| Dãy cảm biến hồng ngoại analog 9 mắt | 1 dãy / 9 mắt | Phân biệt vạch và nền, xác định vị trí line |
+| LED đỏ | 9 | Hàng LED của cụm dò line |
+| Phototransistor thu hồng ngoại PT334-6B | 9 | Hàng thu tín hiệu của cụm dò line |
+| Điện trở 120 Ω | Theo PCB | Linh kiện thụ động trên PCB |
+| Điện trở 10 kΩ | Theo PCB | Linh kiện thụ động trên PCB |
 | Driver động cơ hai kênh, giao tiếp kiểu TB6612FNG | 1 | Điều khiển chiều quay và PWM cho hai động cơ |
 | Động cơ DC giảm tốc N20, không encoder | 2 | Dẫn động bánh trái và bánh phải |
 | Bánh xe chủ động | 2 | Truyền chuyển động từ động cơ xuống mặt đường |
 | Bánh tự do / cụm đỡ phía trước | 1 | Đỡ và cân bằng thân xe |
 | Cảm biến khoảng cách ToF VL53L0X | 1 | Phát hiện vật cản phía trước |
 | Module MPU6050 | 1 | Đọc gia tốc và tốc độ góc; hỗ trợ điều khiển hướng |
-| Pin 18650 và khay nối tiếp 2 cell | 2 cell / 1 khay | Cấp nguồn cho xe |
-| Module hạ áp LM2596 | 1 | Tạo nhánh nguồn 6 V theo cấu hình nguồn hiện có |
-| Mạch hạ áp MP1584 | 1 | Tạo nhánh 5 V trên mạch theo tài liệu phần cứng |
+| Pack pin 2S kết hợp mạch sạc | 1 bộ | Cấp nguồn trực tiếp vào VM và nạp lại pin |
+| Mạch hạ áp MP1584 | 1 | Tạo nhánh nguồn 5 V trên PCB |
 | Nút START và CAL | 2 | Thao tác bắt đầu và hiệu chuẩn |
 | LED CAL và READY | 2 | Báo trạng thái hiệu chuẩn và sẵn sàng |
 | Khung xe, gá động cơ, dây và đầu nối | 1 bộ | Lắp ráp và kết nối các khối |
 
-Danh sách được đối chiếu với ảnh xe và cấu hình phần cứng hiện có. Mã driver và khối nguồn được ghi theo tài liệu/cấu hình; ảnh hiện tại chưa đủ rõ để đọc toàn bộ nhãn linh kiện. Mã mắt thu/phát IR và bảng kê linh kiện thụ động sẽ được bổ sung cùng thiết kế PCB.
+Hai hàng của cụm dò line có tổng cộng 18 phần tử quang, gồm 9 LED đỏ và 9 PT334-6B. Tín hiệu thu được đọc qua 9 kênh analog S1–S9. Số lượng cụ thể của điện trở, tụ và đầu nối sẽ được bổ sung cùng thiết kế PCB.
 
 ## Các chân và cổng sử dụng
 
-Các số dưới đây là **GPIO của ESP32-S3**, không phải số thứ tự chân trên giắc hoặc socket. Bảng được đối chiếu từ cấu hình chân của dự án hiện tại.
-
 ### Cảm biến dò line
 
-| Mắt cảm biến | GPIO ESP32-S3 | Kiểu tín hiệu |
+| Kênh cảm biến | GPIO ESP32-S3 | Kiểu tín hiệu |
 |---|---:|---|
 | S1 | 1 | Analog / ADC1 |
 | S2 | 2 | Analog / ADC1 |
@@ -109,7 +107,7 @@ Bus mặc định chạy ở 400 kHz. Hai module dùng chung SDA/SCL và GND. M�
 
 ### Các nhánh nguồn
 
-Theo cấu hình phần cứng hiện có: khay 2 pin 18650 nối tiếp cấp vào LM2596; đầu ra dự kiến 6 V cấp nhánh VM/nguồn vào mạch, MP1584 tạo nhánh 5 V trên mạch. ESP32-S3, driver và cảm biến cần chung GND. Các mức 6 V/5 V ở đây là cấu hình thiết kế, chưa phải số đo dưới tải.
+Pack pin 2S kết hợp mạch sạc cấp nguồn trực tiếp vào chân **VM** của driver động cơ. Mạch MP1584 trên PCB tạo nhánh nguồn 5 V. ESP32-S3, driver và các cảm biến dùng chung GND.
 
 ## Hình ảnh xe
 
@@ -117,7 +115,7 @@ Theo cấu hình phần cứng hiện có: khay 2 pin 18650 nối tiếp cấp v
 
 | Toàn cảnh xe với board ESP32-S3 | PCB và các module khi tháo board ESP32-S3 |
 |---|---|
-| <img src="media/images/robot-top.jpg" alt="Toàn cảnh xe với board ESP32-S3" width="360"> | <img src="media/images/robot-pcb.jpg" alt="PCB, khối nguồn và driver động cơ" width="360"> |
+| <img src="media/images/robot-top-portrait.jpg" alt="Toàn cảnh xe với board ESP32-S3" width="360"> | <img src="media/images/robot-pcb.jpg" alt="PCB, khối nguồn và driver động cơ" width="360"> |
 
 Mặt dưới khung xe và cụm đỡ phía trước:
 
@@ -125,11 +123,7 @@ Mặt dưới khung xe và cụm đỡ phía trước:
 
 ## Video chạy thử
 
-[**Xem / tải video chạy thử**](media/videos/vid_test.mp4)
-
-Video dài khoảng **16 giây**, độ phân giải **720 × 1280**, ghi lại xe di chuyển trên map line băng keo đen có các đoạn cong và nhiều nhánh.
-
-Đoạn quay minh họa lượt chạy thực tế; các bài thử riêng về né vật cản và bắt lại line sẽ được bổ sung khi có tư liệu tương ứng.
+- [Video chạy thử 01](media/videos/vid_test.mp4)
 
 ## Mạch PCB
 
