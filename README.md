@@ -127,7 +127,12 @@ Mặt dưới khung xe và cụm đỡ phía trước:
 
 ## Mạch PCB
 
-**Sẽ đăng sau.** File thiết kế, sơ đồ nguyên lý, bản vẽ PCB và Gerber sẽ được bổ sung tại thư mục [pcb](pcb/README.md).
+Thiết kế được thực hiện trên EasyEDA. Các tệp phần cứng đã công bố:
+
+- [Sơ đồ nguyên lý XeV2 (PDF)](pcb/Schematic_XeV2_2026-11-04.pdf)
+- [Bộ Gerber XeV2, gồm file khoan (ZIP)](pcb/Gerber_XeV2_PCB_XeV2_2_2026-11-04.zip)
+
+Xem thông tin tệp và ghi chú đối chiếu linh kiện tại [thư mục PCB](pcb/README.md).
 
 ## Code
 
