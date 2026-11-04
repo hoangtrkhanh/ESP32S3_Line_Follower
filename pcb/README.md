@@ -1,6 +1,6 @@
 # Mạch PCB XeV2
 
-Thiết kế được thực hiện trên EasyEDA. Hai tệp bên dưới được giữ nguyên theo bản xuất ngày 04/11/2026.
+Thiết kế được thực hiện trên EasyEDA.
 
 | Tệp | Nội dung |
 |---|---|
