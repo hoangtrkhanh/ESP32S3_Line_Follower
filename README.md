@@ -136,4 +136,18 @@ Xem thông tin tệp và ghi chú đối chiếu linh kiện tại [thư mục P
 
 ## Code
 
-**Sẽ đăng sau.** Mã nguồn, hướng dẫn biên dịch và hướng dẫn nạp sẽ được bổ sung tại thư mục [code](code/README.md).
+Hai chương trình PID dò line cơ bản (9 mắt + TB6612 và 16 mắt + BTS7960) nằm trong thư mục [code](code/README.md).
+
+## Giấy phép
+
+Toàn bộ dự án (PCB, code, hình ảnh, video) thuộc giấy phép **[Creative Commons BY-NC-SA 4.0](LICENSE)**, tác giả **Hoang Trong Khanh**.
+
+- **Được phép:** học, sao chép, sửa đổi, chia sẻ lại.
+- **Không được phép:** dùng vào mục đích thương mại (bán mạch, bán xe, bán bộ kit, bán khóa học hay dịch vụ có dùng thiết kế hoặc code này) khi chưa có sự đồng ý bằng văn bản của tác giả.
+- **Bắt buộc khi dùng lại hoặc sửa đổi:**
+  - Ghi tên tác giả **Hoang Trong Khanh** và link tới repo này.
+  - **Code:** giữ nguyên dòng bản quyền ở đầu mỗi file.
+  - **PCB:** giữ nguyên chữ ký và dòng chữ "Design by Hoang Trong Khanh" trên lớp in chữ của mạch khi đặt làm mạch.
+  - Bản sửa đổi phải chia sẻ với cùng giấy phép CC BY-NC-SA 4.0.
+
+Liên hệ tác giả qua GitHub nếu muốn dùng cho mục đích thương mại.
