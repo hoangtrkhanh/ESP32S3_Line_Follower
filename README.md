@@ -138,15 +138,20 @@ Xem thông tin tệp và ghi chú đối chiếu linh kiện tại [thư mục P
 
 Hai chương trình PID dò line cơ bản (9 mắt + TB6612 và 16 mắt + BTS7960) nằm trong thư mục [code](code/README.md).
 
+## File in 3D
+
+Khung, gá motor và khay pin cho XeV2 (9 mắt) và XeV3 (16 mắt, motor N20 hoặc GA25) nằm trong thư mục [3d](3d/README.md), kèm ảnh xem trước từng chi tiết.
+
 ## Giấy phép
 
-Toàn bộ dự án (PCB, code, hình ảnh, video) thuộc giấy phép **[Creative Commons BY-NC-SA 4.0](LICENSE)**, tác giả **Hoang Trong Khanh**.
+Toàn bộ dự án (PCB, code, file in 3D, hình ảnh, video) thuộc giấy phép **[Creative Commons BY-NC-SA 4.0](LICENSE)**, tác giả **Hoang Trong Khanh**.
 
 - **Được phép:** học, sao chép, sửa đổi, chia sẻ lại.
-- **Không được phép:** dùng vào mục đích thương mại (bán mạch, bán xe, bán bộ kit, bán khóa học hay dịch vụ có dùng thiết kế hoặc code này) khi chưa có sự đồng ý bằng văn bản của tác giả.
+- **Không được phép:** dùng vào mục đích thương mại (bán mạch, bán khung in, bán xe, bán bộ kit, bán khóa học hay dịch vụ có dùng thiết kế hoặc code này) khi chưa có sự đồng ý bằng văn bản của tác giả.
 - **Bắt buộc khi dùng lại hoặc sửa đổi:**
   - Ghi tên tác giả **Hoang Trong Khanh** và link tới repo này.
   - **Code:** giữ nguyên dòng bản quyền ở đầu mỗi file.
+  - **File in 3D:** ghi tên tác giả khi chia sẻ lại file gốc hoặc bản sửa.
   - **PCB:** giữ nguyên chữ ký và dòng chữ "Design by Hoang Trong Khanh" trên lớp in chữ của mạch khi đặt làm mạch.
   - Bản sửa đổi phải chia sẻ với cùng giấy phép CC BY-NC-SA 4.0.
 
