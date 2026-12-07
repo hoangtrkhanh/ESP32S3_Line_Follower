@@ -13,7 +13,7 @@ Dự án xe dò line dùng ESP32-S3, mạch PCB tự thiết kế, điều khi�
 | Code mẫu | [XeV2_LineFollower_PID](XeV2_9Mat/Code/XeV2_LineFollower_PID/XeV2_LineFollower_PID.ino) | [XeV3_LineFollower_PID](XeV3_16Mat/Code/XeV3_LineFollower_PID/XeV3_LineFollower_PID.ino) |
 | File in 3D | [XeV2_N20](XeV2_9Mat/3D/XeV2_Frame_N20_STL.zip) | [XeV3_N20](XeV3_16Mat/3D/XeV3_Frame_N20_STL.zip), [XeV3_GA25](XeV3_16Mat/3D/XeV3_Frame_GA25_STL.zip) |
 
-<img src="XeV2_9Mat/Media/Images/XeV2_Front.jpg" alt="Xe dò line XeV2" width="440">
+<img src="Media/PCB_XeV2_XeV3.jpg" alt="PCB XeV3 (mạch mắt ARC16 và mạch chính GA25_72, màu xanh) và PCB XeV2 (màu đỏ)" width="640">
 
 ## Giấy phép
 
