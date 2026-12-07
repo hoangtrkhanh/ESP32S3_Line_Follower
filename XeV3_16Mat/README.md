@@ -2,8 +2,6 @@
 
 Bản nâng cấp của XeV2: 2 mạch tự thiết kế trên KiCad — **mạch chính GA25_72** (72 × 69,5 mm, 2 lớp) cắm board ESP32-S3 DevKit, và **mạch mắt ARC16** (16 cặp hồng ngoại xếp vòng cung, đọc qua bộ dồn kênh CD74HC4067). Động cơ dùng N20 hoặc GA25-370 có encoder, cầu H BTS7960, pin LiPo 3S.
 
-> Mạch XeV3 đã qua DRC (0 lỗi) nhưng **chưa được kiểm chứng hết sau khi đặt sản xuất**.
-
 ## Linh kiện sử dụng
 
 | Linh kiện | Số lượng | Công dụng |
