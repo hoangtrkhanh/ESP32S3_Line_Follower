@@ -85,6 +85,8 @@ Header dự phòng 2×4: GND, 3V3, IO0, IO3, IO45, IO46, TX, RX.
 
 Bộ Gerber của mạch chính GA25_72 và mạch mắt ARC16 v4: [thư mục PCB](PCB/README.md).
 
+> **Chú ý khi lắp:** chân MP1584 và cực jack XT30 trên mạch chính bị ngược. Lắp theo đúng chiều trong ảnh mạch chính bên dưới — xem thêm [lưu ý khi lắp](PCB/README.md#lưu-ý-khi-lắp-mạch-chính-ga25_72).
+
 | Mạch chính — mặt trên (nút, MPU-6050, buck) | Mạch chính — mặt dưới (4 × BTS7960) |
 |---|---|
 | <img src="Media/Images/XeV3_MainBoard_Front.jpg" alt="Mạch chính GA25_72 mặt trên" width="380"> | <img src="Media/Images/XeV3_MainBoard_Back.jpg" alt="Mạch chính GA25_72 mặt dưới" width="380"> |
