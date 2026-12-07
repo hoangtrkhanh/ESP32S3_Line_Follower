@@ -121,9 +121,16 @@ Mặt dưới khung xe và cụm đỡ phía trước:
 
 <img src="Media/Images/XeV2_Underbody.jpg" alt="Mặt dưới khung xe dò line" width="560">
 
+Bản lắp trên khung in 3D (N20):
+
+| Mặt trên | Mặt dưới | Chạy trên sa bàn |
+|---|---|---|
+| <img src="Media/Images/XeV2_Frame_Top.jpg" alt="XeV2 trên khung in 3D, mặt trên" width="260"> | <img src="Media/Images/XeV2_Frame_Bottom.jpg" alt="XeV2 trên khung in 3D, mặt dưới" width="260"> | <img src="Media/Images/XeV2_On_Track.jpg" alt="XeV2 trên sa bàn" width="200"> |
+
 ## Video chạy thử
 
 - [Video chạy thử 01](Media/Videos/XeV2_Test_Run_01.mp4)
+- [Video chạy thử 02 — khung in 3D](Media/Videos/XeV2_Test_Run_02.mp4)
 
 ## Mạch PCB
 

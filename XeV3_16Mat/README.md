@@ -2,7 +2,7 @@
 
 Bản nâng cấp của XeV2: 2 mạch tự thiết kế trên KiCad — **mạch chính GA25_72** (72 × 69,5 mm, 2 lớp) cắm board ESP32-S3 DevKit, và **mạch mắt ARC16** (16 cặp hồng ngoại xếp vòng cung, đọc qua bộ dồn kênh CD74HC4067). Động cơ dùng N20 hoặc GA25-370 có encoder, cầu H BTS7960, pin LiPo 3S.
 
-> Mạch XeV3 đã qua DRC (0 lỗi) nhưng **chưa được kiểm chứng hết sau khi đặt sản xuất**. Ảnh và video xe thật sẽ bổ sung sau.
+> Mạch XeV3 đã qua DRC (0 lỗi) nhưng **chưa được kiểm chứng hết sau khi đặt sản xuất**.
 
 ## Linh kiện sử dụng
 
@@ -85,7 +85,19 @@ Header dự phòng 2×4: GND, 3V3, IO0, IO3, IO45, IO46, TX, RX.
 
 ## Mạch PCB
 
-Bộ Gerber của mạch chính GA25_72 và mạch mắt ARC16 v4: [thư mục PCB](PCB/README.md). Ảnh mạch sẽ bổ sung sau.
+Bộ Gerber của mạch chính GA25_72 và mạch mắt ARC16 v4: [thư mục PCB](PCB/README.md).
+
+| Mạch chính — mặt trên (nút, MPU-6050, buck) | Mạch chính — mặt dưới (4 × BTS7960) |
+|---|---|
+| <img src="Media/Images/XeV3_MainBoard_Front.jpg" alt="Mạch chính GA25_72 mặt trên" width="380"> | <img src="Media/Images/XeV3_MainBoard_Back.jpg" alt="Mạch chính GA25_72 mặt dưới" width="380"> |
+
+| Mạch mắt ARC16 — mặt LED (hướng xuống sàn) | Mạch mắt ARC16 — mặt linh kiện (mux CD74HC4067) |
+|---|---|
+| <img src="Media/Images/XeV3_SensorBoard_Front.jpg" alt="Mạch mắt ARC16 mặt LED" width="320"> | <img src="Media/Images/XeV3_SensorBoard_Back.jpg" alt="Mạch mắt ARC16 mặt linh kiện" width="320"> |
+
+## Video chạy thử
+
+- [Video chạy thử 01](Media/Videos/XeV3_Test_Run_01.mp4)
 
 ## Code
 

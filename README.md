@@ -15,16 +15,6 @@ Dự án xe dò line dùng ESP32-S3, mạch PCB tự thiết kế, điều khi�
 
 <img src="XeV2_9Mat/Media/Images/XeV2_Front.jpg" alt="Xe dò line XeV2" width="440">
 
-## Cấu trúc thư mục
-
-```
-XeV2_9mat/     pcb/  code/  3d/  media/   (bản 9 mắt + TB6612)
-XeV3_16mat/    pcb/  code/  3d/           (bản 16 mắt + BTS7960)
-LICENSE        CC BY-NC-SA 4.0
-```
-
-Code mẫu là PID dò line cơ bản, không xử lý gì thêm — để người học tự phát triển.
-
 ## Giấy phép
 
 Toàn bộ dự án (PCB, code, file in 3D, hình ảnh, video) thuộc giấy phép **[Creative Commons BY-NC-SA 4.0](LICENSE)**, tác giả **Hoang Trong Khanh**.
